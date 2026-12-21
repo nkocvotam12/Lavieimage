@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="197.493" height="120" viewBox="0 0 197.493 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1869">
+<path id="Rectangle 5779" d="M2 60C2 27.9675 27.9675 2 60 2H100L103.112 17.8728C104.366 24.2661 106.411 30.4783 109.2 36.3661L117.181 53.2162C121.032 61.3449 126.251 68.7511 132.611 75.1111L146.882 89.3815C153.246 95.7464 160.659 100.969 168.795 104.82L196.638 118H60C27.9675 118 2 92.0325 2 60Z" fill="#121212" fill-opacity="0.87"/>
+<path id="Rectangle 5778" d="M2 60C2 27.9675 27.9675 2 60 2H100L103.112 17.8728C104.366 24.2661 106.411 30.4783 109.2 36.3661L117.181 53.2162C121.032 61.3449 126.251 68.7511 132.611 75.1111L146.882 89.3815C153.246 95.7464 160.659 100.969 168.795 104.82L196.638 118H60C27.9675 118 2 92.0325 2 60Z" fill="url(#paint0_radial_0_4)" fill-opacity="0.87"/>
+<path id="Rectangle 5780" d="M100.823 1L100.981 1.80762L104.094 17.6807C105.331 23.9923 107.35 30.1258 110.104 35.9385L118.085 52.7881C121.886 60.8132 127.039 68.1253 133.318 74.4043L147.589 88.6748C153.873 94.9584 161.191 100.114 169.223 103.916L197.065 117.096L196.638 119H60C27.4152 119 1 92.5848 1 60C1 27.4152 27.4152 1 60 1H100.823Z" stroke="#1D1D1D" stroke-width="2"/>
+<g id="Frame 1182">
+<rect x="6.75" y="6.75" width="178.5" height="106.5" rx="53.25" stroke="url(#paint1_linear_0_4)" stroke-width="0.5"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(72 57.5) rotate(91.4502) scale(39.5127 66.2987)">
+<stop stop-color="#2A2A2A"/>
+<stop offset="1" stop-color="#0D0C0C" stop-opacity="0.8"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_4" x1="13" y1="84.5" x2="71.5" y2="155.5" gradientUnits="userSpaceOnUse">
+<stop offset="0.336509" stop-color="#9F111C"/>
+<stop offset="0.362305" stop-color="#39060A" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
